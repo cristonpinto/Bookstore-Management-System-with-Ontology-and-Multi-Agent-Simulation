@@ -11,6 +11,52 @@
 
 A sophisticated bookstore management system that integrates **ontology-based knowledge representation** with **multi-agent simulation technology**. This project demonstrates advanced concepts in complex systems engineering using cutting-edge frameworks like Owlready2 and Mesa.
 
+## 🌟 **Key Features**
+
+- 🧠 **Ontology-Based Knowledge Representation** using Owlready2
+- 🤖 **Multi-Agent Simulation** with Mesa framework
+- 📊 **Real-time Analytics Dashboard** with interactive visualizations  
+- 💬 **Message Bus Communication** between autonomous agents
+- 🎛️ **GUI Control Panel** for simulation management
+- 📈 **Performance Monitoring** and business intelligence
+- 🧪 **Comprehensive Testing Suite** with validation scripts
+
+## 🏗️ **System Architecture**
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    Presentation Layer                        │
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐ │
+│  │  Enhanced GUI   │  │  Real-time      │  │  Data           │ │
+│  │  Dashboard      │  │  Visualization  │  │  Analytics      │ │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘ │
+└─────────────────────────────────────────────────────────────┘
+                                │
+┌─────────────────────────────────────────────────────────────┐
+│                   Application Layer                          │
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐ │
+│  │  Mesa           │  │  Message Bus    │  │  Data           │ │
+│  │  Simulation     │  │  Communication  │  │  Collector      │ │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘ │
+└─────────────────────────────────────────────────────────────┘
+                                │
+┌─────────────────────────────────────────────────────────────┐
+│                     Agent Layer                             │
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐ │
+│  │  Book Agent     │  │  Customer       │  │  Employee       │ │
+│  │                 │  │  Agent          │  │  Agent          │ │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘ │
+└─────────────────────────────────────────────────────────────┘
+                                │
+┌─────────────────────────────────────────────────────────────┐
+│                   Knowledge Layer                           │
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐ │
+│  │  Owlready2      │  │  Ontology       │  │  Knowledge      │ │
+│  │  Framework      │  │  Classes        │  │  Base           │ │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘ │
+└─────────────────────────────────────────────────────────────┘
+```
+
 ---
 
 ## 📁 **PROJECT FILES**
